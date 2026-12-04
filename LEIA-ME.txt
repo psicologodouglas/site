@@ -1,0 +1,13 @@
+SITE DOUGLAS DE SOUZA | PSICÓLOGO
+Todos os arquivos ficam na raiz (sem pastas). Suba tudo direto no repositório.
+
+ANTES DE PUBLICAR
+1. Fotos reais: adicione na raiz dois arquivos com estes nomes exatos
+   - douglas-hero.webp  (foto principal, vertical 4:5, mín. 880x1100)
+   - douglas-sobre.webp (segunda foto, vertical 4:5)
+   Enquanto não existirem, o site mostra um espaço verde reservado.
+2. Domínio: substitua https://www.douglasdesouzapsicologo.com.br pelo domínio definitivo
+   em todos os .html, sitemap.xml e robots.txt (localizar e substituir).
+3. CRP, formação e abordagem: procure por "a confirmar" e "A inserir" nos .html.
+4. GTM-5BLN625R já instalado no <head> de todas as páginas, com Consent Mode.
+5. Search Console: envie o sitemap.xml após publicar.
